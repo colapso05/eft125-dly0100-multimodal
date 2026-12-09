@@ -1,0 +1,7 @@
+_interno/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/raw/Fashion/
+data/raw/*.csv
